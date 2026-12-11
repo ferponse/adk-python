@@ -88,6 +88,7 @@ async def main():
   manager = BackgroundTaskManager()
   remote = RemoteA2aAgent(
       name='remote_researcher',
+      mode='single_turn',
       description='Remote researcher.',
       agent_card=f'http://127.0.0.1:{port}/.well-known/agent-card.json',
   )
